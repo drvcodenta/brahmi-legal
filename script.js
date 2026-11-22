@@ -102,7 +102,7 @@ faqItems.forEach((item) => {
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const targets = document.querySelectorAll(
-    '.card, .rung, .badge-block, .phase, .practice, .step, .stat, .faq-item',
+    '.card, .rung, .badge-block, .phase, .practice, .step, .faq-item',
   );
   if (!targets.length) return;
 
