@@ -93,6 +93,15 @@ faqItems.forEach((item) => {
   });
 });
 
+// A link to a FAQ item (the hero's "How the trial works" → #trial) opens it,
+// so the visitor lands on the answer rather than on a closed question.
+const openFaqFromHash = () => {
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target && target.classList.contains('faq-item')) target.open = true;
+};
+window.addEventListener('hashchange', openFaqFromHash);
+openFaqFromHash();
+
 // ── Staggered reveal on scroll ─────────────────────────────
 //
 // The class is added by JS, never in the markup: with JS off or an old

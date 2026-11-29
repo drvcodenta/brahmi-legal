@@ -414,6 +414,41 @@ h3 { font-size: 20px; letter-spacing: -0.015em; line-height: 1.25; }
   color: var(--on-surface);
 }
 
+/* Free-trial line: a sand block like the app's accent fills, chip on the
+   left. Full terms live in the #trial FAQ item it links to. */
+.hero-trial {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 28px;
+  padding: 10px 16px;
+  background: var(--sand);
+  color: var(--on-accent);
+  border: var(--border) solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.hero-trial a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+.trial-chip {
+  font-family: var(--display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  background: var(--inverse-surface);
+  color: var(--inverse-on-surface);
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.hero-trial + .store-badges { margin-top: 24px; }
+
 .store-badges {
   display: flex;
   flex-wrap: wrap;
