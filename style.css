@@ -233,14 +233,15 @@ h3 { font-size: 20px; letter-spacing: -0.015em; line-height: 1.25; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--on-surface); }
 .brand:hover { text-decoration: none; }
 
-/* The logo art already carries its own rounded shape, gradient and
-   transparent corners, so the brand mark is left plain here and in the hero —
-   the border, flat fill and hard shadow only squared off its corners and
-   boxed in the one element that is meant to read as the brand itself. The
-   footer and closing-card marks keep the neo-brutal treatment. */
+/* The logo is the app's launcher icon: a square tile (saffron face on
+   cream), so the brand mark gets an app-icon corner radius here and in the
+   hero rather than the neo-brutal border and shadow — those boxed in the one
+   element that is meant to read as the brand itself. The footer and
+   closing-card marks keep the neo-brutal treatment. */
 .brand-icon {
   width: 34px;
   height: 34px;
+  border-radius: 22%;
 }
 
 .brand-name {
@@ -392,6 +393,7 @@ h3 { font-size: 20px; letter-spacing: -0.015em; line-height: 1.25; }
   width: 84px;
   height: 84px;
   margin: 0 auto 24px;
+  border-radius: 22%;
 }
 
 .hero .eyebrow { background: var(--clay); }
