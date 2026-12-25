@@ -952,6 +952,27 @@ h3 { font-size: 20px; letter-spacing: -0.015em; line-height: 1.25; }
 
 .footer-links a:hover { opacity: 1; }
 
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-bottom: 24px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  color: inherit;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.footer-social a:hover { opacity: 1; }
+
 .footer-disclaimer {
   font-size: 13.5px;
   line-height: 1.6;
